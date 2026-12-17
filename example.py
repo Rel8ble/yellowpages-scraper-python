@@ -42,7 +42,7 @@ if DETAILS:
 
 client = ApifyClient(TOKEN)
 run = client.actor("rel8ble/yellowpages-scraper").call(run_input=run_input)
-leads = list(client.dataset(run["defaultDatasetId"]).iterate_items())
+leads = list(client.dataset(run.default_dataset_id).iterate_items())
 
 COLS = ["searchTerm", "location", "name", "phone", "email", "website", "street", "city", "state",
         "zip", "rating", "reviewCount", "yearsInBusiness", "isClaimed", "isServiceAreaOnly",

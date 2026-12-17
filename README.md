@@ -11,7 +11,7 @@ The actor fetches YellowPages search pages over plain HTTP (no headless browser)
 ## Quick start (Python)
 
 ```bash
-pip install apify-client
+pip install "apify-client>=3"
 ```
 
 ```python
@@ -26,7 +26,7 @@ run = client.actor("rel8ble/yellowpages-scraper").call(run_input={
     "includeDetails": False,                     # True adds email, description, GPS (slower)
 })
 
-for b in client.dataset(run["defaultDatasetId"]).iterate_items():
+for b in client.dataset(run.default_dataset_id).iterate_items():
     print(b["name"], b["phone"], b["city"], b["state"], b["website"])
 ```
 

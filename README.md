@@ -2,7 +2,7 @@
 
 A short tutorial for pulling **local business leads from YellowPages.com** in Python with the [YellowPages Scraper](https://apify.com/rel8ble/yellowpages-scraper) actor on Apify. Give it search terms (`plumber`, `dentist`) and US locations (`Austin, TX` or a ZIP) and get one row per business: name, phone, address split into street / city / state / ZIP, website, categories, rating, opening hours, years in business and whether the listing is claimed. Turn on `includeDetails` to add the email (when the business listed one), description, payment methods, social links and GPS coordinates. YellowPages has no public API; this is a working stand-in for lead generation, CRM enrichment and local market sizing.
 
-> Disclosure: I built this actor; it's a paid tool on Apify ($1.50 per 1,000 businesses). The code in this repo is MIT-licensed.
+> Disclosure: I built this actor; it's a paid tool on Apify ($0.95 per 1,000 businesses). The code in this repo is MIT-licensed.
 
 ## How it works
 
